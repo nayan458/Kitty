@@ -1,0 +1,5 @@
+alias cfvim="nvim"
+alias cfp="cf parse"
+alias cfg="cf gen java"
+alias cft="cf test"
+alias cfsub="cf submit"
